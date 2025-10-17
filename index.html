@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DummyJSON Recipes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Delicious Recipes</h1>
+    <p class="sub">Fetched from dummyjson/recipes — click a card to view instructions</p>
+  </header>
+
+  <main id="app" class="grid-container">
+    <div class="loader">Loading recipes…</div>
+  </main>
+
+  <!-- instructions modal -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">✕</button>
+      <h2 id="modalTitle"></h2>
+      <p id="modalMeta" class="meta"></p>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
